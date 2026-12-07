@@ -7,6 +7,13 @@ Status: DRAFT / NO PUBLISH AUTHORITY
 - Incident and eight-dimension novelty review (topic, angle, hook, lesson, problem, structure, visual, CTA):
 - Distinct value and review receipt:
 
+## G0K Knowledge research (mandatory)
+- Scoped knowledge question, reviewed domain(s), source revision and authority: record exact refs in a PRIVATE packet outside this public checkout.
+- State: REVIEWED_RELEVANT or REVIEWED_NO_MATCH; BLOCKED if inaccessible or unresolved.
+- Public-safe review summary: relevance, permitted transferable insight or reason no match; no private repository paths, excerpts, hashes, IDs or confidential claims.
+- Review public primary evidence, rights, freshness, caveats and approved disclosure.
+- Knowledge return: record material reusable findings privately after evaluation; do not auto-promote.
+
 ## G2 Packaging lab
 - 10 long-form titles or 3 Shorts titles, distinct mechanisms:
 - Three title + thumbnail/first-frame concept pairs (visual focal point, words, source, scores 0–12, risks):

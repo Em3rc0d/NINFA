@@ -39,5 +39,10 @@
   "promise_review": "PENDING",
   "rights_status": "PENDING",
   "editorial_status": "PENDING",
-  "publish_authority": "NONE"
+  "publish_authority": "NONE",
+  "knowledge_review": {
+    "status": "PENDING",
+    "summary": "",
+    "disclosure_status": "PENDING"
+  }
 }

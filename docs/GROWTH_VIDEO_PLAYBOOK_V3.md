@@ -9,6 +9,7 @@ Reach the right audience → earn the click/stop → fulfill the promise → del
 | Gate | Work | Required deliverable |
 |---|---|---|
 | G0 Demand | Mine audience questions, official docs, real work, Studio signals and relevant trends; label unknown demand | Audience problem, dated source, pillar, viewer job |
+| G0K Knowledge | Retrieve scoped authoritative knowledge, expand to evidence and review disclosure | Private research packet; public-safe knowledge review summary |
 | G1 Novelty | Compare published/planned/rejected drafts, eight dimensions from V2 | Manual collision review, distinct lesson |
 | G2 Packaging concept | Explore search, curiosity, consequence, payoff, contrast and decision | 10 long-form titles, 3 pairs; Shorts 3 title/first-frame pairs; 3–5 hooks |
 | G3 Evidence | Run test/build or attribute external evidence; record limits | Claim ledger, proof refs, selected evidence class |
@@ -19,7 +20,7 @@ Reach the right audience → earn the click/stop → fulfill the promise → del
 | G8 Release | Review exact output and platform preview; owner approval | Existing release gates, approved artifact; no authority from this guide |
 | G9 Learning | Capture dated matched windows; investigate bottleneck | RETAIN / REVISE / REJECT / INCONCLUSIVE with next hypothesis |
 
-Every video begins with [brief](../content/templates/VIDEO_GROWTH_BRIEF.md). Concepts may precede evidence; factual result wording may not. A draft can be refined before G6. No final production while any applicable gate is unresolved. Old review renders do not become approved retroactively.
+Every video begins with [brief](../content/templates/VIDEO_GROWTH_BRIEF.md) and the [knowledge-to-video contract](KNOWLEDGE_TO_VIDEO.md). G0K is mandatory: reviewed applicable knowledge, or a documented no-match after actual scoped search. Unavailable access blocks this gate; never manufacture a review. Concepts may precede evidence; factual result wording may not. A draft can be refined before G6. No final production while any applicable gate is unresolved. Old review renders do not become approved retroactively.
 
 ## 3. Packaging lab
 Long-form: generate ten distinct title hypotheses spanning at least three mechanisms; shortlist three distinct title/thumbnail combinations. Shorts: three title/first-frame concepts, 3–5 opening hooks, cover if supported. Avoid synonymous variants. A strong candidate puts concrete stakes early and is comprehensible on mobile. Choose high intensity where the facts support it; do not force clickbait when clarity wins.

@@ -47,9 +47,9 @@ Exceptions require an explicit reason.
 
 ## Production loop
 
-Market signals → topic/novelty gate → provisional title/thumbnail/hook lab → research/experiment/evidence → final promise lock → retention script and storyboard → growth preflight → narration/render → audiovisual and destination QA → human approval → authorized upload → matched analytics → learning loop.
+Market signals → scoped knowledge retrieval and disclosure review → topic/novelty gate → provisional title/thumbnail/hook lab → research/experiment/evidence → final promise lock → retention script and storyboard → growth preflight → narration/render → audiovisual and destination QA → human approval → authorized upload → matched analytics → learning loop.
 
-Every new video uses the [V3 playbook](GROWTH_VIDEO_PLAYBOOK_V3.md), [brief](../content/templates/VIDEO_GROWTH_BRIEF.md) and offline structural preflight. No costly final rendering before the editorial gate. Existing release contracts are unchanged.
+Every new video uses the [V3 playbook](GROWTH_VIDEO_PLAYBOOK_V3.md), [brief](../content/templates/VIDEO_GROWTH_BRIEF.md) and offline structural preflight. No costly final rendering before the editorial gate. Use the [knowledge-to-video contract](KNOWLEDGE_TO_VIDEO.md); the authorized private knowledge source remains read-only for NINFA and private research packets stay outside this checkout. Existing release contracts are unchanged.
 
 ## Current production architecture
 

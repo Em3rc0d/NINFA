@@ -75,6 +75,8 @@ See [docs/CHANNEL_THESIS.md](docs/CHANNEL_THESIS.md).
 
 **Required for new video jobs:** [Growth & Video Production Playbook V3](docs/GROWTH_VIDEO_PLAYBOOK_V3.md), [per-video brief](content/templates/VIDEO_GROWTH_BRIEF.md) and [offline growth preflight](tools/growth-preflight/README.md). Package first, validate proof, lock promise and retention beats before final production. Growth outcomes are not guaranteed.
 
+**Knowledge-first research:** [Knowledge-to-Video Contract](docs/KNOWLEDGE_TO_VIDEO.md) requires selective review of the authorized knowledge base before topic selection and scripting, followed by independent public-source verification and disclosure review. No private corpus is mirrored here.
+
 ## Production stack proven in MK1
 
 Script → scene manifest → local Kokoro narration → real evidence / browser captures / diagrams / motion graphics → FFmpeg assembly → captions → QA → YouTube.

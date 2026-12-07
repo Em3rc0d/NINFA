@@ -89,6 +89,7 @@ const fixture={
   "editorial_status": "PASS",
   "publish_authority": "NONE"
 };
+fixture.knowledge_review={status:"REVIEWED_RELEVANT",summary:"Synthetic fixture, no private source content.",disclosure_status:"PASS"};
 test("valid fixture",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>{})(b);assert.equal(validateGrowthBrief(b).ok,true);});
 test("wrong brand",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.brand="Other")(b);assert.equal(validateGrowthBrief(b).ok,false);});
 test("duplicate title",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.titles[2]=b.titles[1])(b);assert.equal(validateGrowthBrief(b).ok,false);});
@@ -103,3 +104,10 @@ test("missing script",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.scr
 test("duplicate mechanism",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.pairs[1].mechanism=b.pairs[0].mechanism)(b);assert.equal(validateGrowthBrief(b).ok,false);});
 test("invalid chosen pair",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.selected_pair=8)(b);assert.equal(validateGrowthBrief(b).ok,false);});
 test("unknown evidence",()=>{const b=JSON.parse(JSON.stringify(fixture));(b=>b.claims[0].evidence_class="UNKNOWN")(b);assert.equal(validateGrowthBrief(b).ok,false);});
+
+test("missing knowledge review blocks",()=>{const b=JSON.parse(JSON.stringify(fixture));delete b.knowledge_review;assert.equal(validateGrowthBrief(b).ok,false);});
+test("unavailable knowledge blocks",()=>{const b=JSON.parse(JSON.stringify(fixture));b.knowledge_review.status="BLOCKED";assert.equal(validateGrowthBrief(b).ok,false);});
+test("reviewed no match permitted",()=>{const b=JSON.parse(JSON.stringify(fixture));b.knowledge_review.status="REVIEWED_NO_MATCH";assert.equal(validateGrowthBrief(b).ok,true);});
+test("disclosure pending blocks",()=>{const b=JSON.parse(JSON.stringify(fixture));b.knowledge_review.disclosure_status="PENDING";assert.equal(validateGrowthBrief(b).ok,false);});
+test("empty summary blocks",()=>{const b=JSON.parse(JSON.stringify(fixture));b.knowledge_review.summary="";assert.equal(validateGrowthBrief(b).ok,false);});
+test("private metadata field rejected",()=>{const b=JSON.parse(JSON.stringify(fixture));b.knowledge_review.private_refs=["fixture"];assert.equal(validateGrowthBrief(b).ok,false);});

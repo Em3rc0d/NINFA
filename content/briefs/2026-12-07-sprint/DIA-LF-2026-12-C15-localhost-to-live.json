@@ -1,0 +1,139 @@
+{
+  "schema_version": "3.0",
+  "brand": "Does It Automate?",
+  "locale": "en",
+  "format": "LONG_FORM",
+  "novelty_status": "PENDING",
+  "selected_pair": 0,
+  "script_ref": "",
+  "storyboard_ref": "",
+  "rights_review_ref": "",
+  "editorial_review_ref": "",
+  "promise_review": "PENDING",
+  "rights_status": "PENDING",
+  "editorial_status": "PENDING",
+  "publish_authority": "NONE",
+  "content_id": "DIA-LF-2026-12-C15-localhost-to-live",
+  "audience_problem": "A developer's app works on localhost, but they need a public URL to show a client, receive a webhook or test on a phone, and don't know which free option is safe or permanent.",
+  "pillar": "BUILD_AUTOMATE",
+  "viewer_job": "Decide",
+  "demand_status": "SOURCED",
+  "demand_refs": [
+    "Owner Studio screenshots, manual observation 2026-12-07 (last 28 days): predecessor long-form 'Turn Your Old PC Into a Home Server' is the top long-form; YouTube search = 21.0% of views. Adjacent-topic signal, not topic-specific demand.",
+    "Owner Studio top content (28 days, 2026-12-07): 'Your App Works on Localh…' 230 views — highest on channel."
+  ],
+  "novelty_review_ref": "content/briefs/2026-12-07-sprint/NOVELTY_REVIEW.md",
+  "novelty_dimensions": {
+    "topic": "Exposing a local app to the internet: temporary tunnel, private-network funnel, real hosting",
+    "angle": "Long-form decision follow-up to the localhost Short; each option tested live with its catch",
+    "hook": "Same app: localhost on laptop, then live on a phone over mobile data",
+    "lesson": "Localhost proves the code, not the edge: a public URL also needs stable routing, TLS, uptime and secrets — and each free option trades one of these",
+    "problem": "Developers pick the first tunnel they find and ship a demo/testing tool as if it were production",
+    "structure": "hard cut demo → three options, each: setup → live test → catch → decision table",
+    "visual": "Split screen laptop/phone, terminal commands, live URL on phone, decision table",
+    "cta": "Next: put the app on the old-PC server permanently (links A1)"
+  },
+  "titles": [
+    "Your App Works on Localhost — Now Put It Online for $0",
+    "From Localhost to a Real URL in 10 Minutes",
+    "3 Free Ways to Put Localhost on the Internet (and Their Catch)",
+    "Why 'It Works on Localhost' Isn't Enough",
+    "Stop Opening Ports on Your Router",
+    "The Free Tunnel Trick Every Developer Should Know",
+    "Cloudflare Tunnel vs Tailscale Funnel vs Real Hosting",
+    "I Shared My Localhost App With the Internet. Here's What Broke.",
+    "How to Show a Client Your App Without Deploying It",
+    "Localhost to Live: Which Free Option Should You Use?"
+  ],
+  "hooks": [
+    {
+      "text": "This app only exists on my laptop. Watch it open on my phone, on mobile data, ten seconds from now.",
+      "mechanism": "visible transformation"
+    },
+    {
+      "text": "'It works on localhost' means your code works. It doesn't mean anyone else can reach it.",
+      "mechanism": "misconception"
+    },
+    {
+      "text": "There are three free ways to put this online, and each one has a catch nobody puts in the tutorial.",
+      "mechanism": "comparison"
+    },
+    {
+      "text": "If your plan to share a demo is opening a port on your router, stop. There's a safer way that takes one command.",
+      "mechanism": "scoped risk"
+    }
+  ],
+  "pairs": [
+    {
+      "title": "Your App Works on Localhost — Now Put It Online for $0",
+      "visual": "localhost:3000 in a browser bar, arrow to a phone showing the live app; words: LOCALHOST → LIVE",
+      "mechanism": "practical payoff",
+      "score": 10
+    },
+    {
+      "title": "3 Free Ways to Put Localhost on the Internet (and Their Catch)",
+      "visual": "Three labeled lanes, one with a warning icon; words: 3 WAYS. 1 CATCH.",
+      "mechanism": "comparison",
+      "score": 9
+    },
+    {
+      "title": "Stop Opening Ports on Your Router",
+      "visual": "Router with a red open-port icon crossed out; words: CLOSE IT.",
+      "mechanism": "scoped risk",
+      "score": 8
+    }
+  ],
+  "selected_hook": "This app only exists on my laptop. Watch it open on my phone, on mobile data, ten seconds from now.",
+  "claims": [
+    {
+      "id": "C15-C1",
+      "wording": "One cloudflared command gives a temporary trycloudflare.com URL without an account; the URL changes each run and dies when the process stops.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/ and https://developers.cloudflare.com/tunnel/concepts/ (checked 2026-12-07)",
+      "scope": "Quick Tunnels are for testing; recheck on recording day",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C2",
+      "wording": "Quick Tunnels have no uptime guarantee, cap in-flight requests (200) and don't support Server-Sent Events.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/trycloudflare/ (checked 2026-12-07)",
+      "scope": "Limits may change",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C3",
+      "wording": "Tailscale Funnel exposes a local port to the public internet over HTTPS; anyone with the URL can access it, and it must be enabled by a tailnet admin.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://tailscale.com/docs/features/tailscale-funnel and https://tailscale.com/docs/use-cases/application-testing/share-local-dev-server-with-internet (checked 2026-12-07)",
+      "scope": "Personal plan is non-commercial use",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C4",
+      "wording": "Each option worked / failed on our app as shown, including a test from mobile data.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending live tests",
+      "scope": "Owner's app and network",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C5",
+      "wording": "A container that runs locally still needs edge routing, TLS, DNS and secrets to be a public service.",
+      "evidence_class": "ILLUSTRATIVE",
+      "source_ref": "Own explanation + on-screen diagram",
+      "scope": "Conceptual; not a benchmark",
+      "reviewed": false
+    }
+  ],
+  "promise": "You'll know which free way to put a localhost app online fits your case — quick demo, webhook testing, or something that stays up — and the catch of each.",
+  "payoff": "Three options demonstrated live on the same app from a phone, with the observed catch for each and a one-screen decision table.",
+  "duration_rationale": "Three live setups plus a decision table; 8-11 min. Each option must change the viewer's decision or be cut.",
+  "primary_metric": "Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short",
+  "hypothesis": "A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.",
+  "knowledge_review": {
+    "status": "REVIEWED_RELEVANT",
+    "summary": "Internal deployment notes support the episode's central distinction as creative guidance: containers make code portable, but a public service also depends on routing, TLS, DNS and secrets. Public tool facts come from current official documentation, checked on 2026-12-07 and to be rechecked on recording day.",
+    "disclosure_status": "PENDING"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "3.0",
+  "brand": "Does It Automate?",
+  "locale": "en",
+  "format": "LONG_FORM",
+  "novelty_status": "PENDING",
+  "selected_pair": 0,
+  "script_ref": "",
+  "storyboard_ref": "",
+  "rights_review_ref": "",
+  "editorial_review_ref": "",
+  "promise_review": "PENDING",
+  "rights_status": "PENDING",
+  "editorial_status": "PENDING",
+  "publish_authority": "NONE",
+  "content_id": "DIA-LF-2026-12-C16-local-llm-4gb-gpu",
+  "audience_problem": "People with an older gaming GPU want to know if a private, local ChatGPT-style model is actually usable on it before spending time or money.",
+  "pillar": "EXPERIMENT_STRESS",
+  "viewer_job": "Evaluate",
+  "demand_status": "UNKNOWN",
+  "demand_refs": [],
+  "novelty_review_ref": "content/briefs/2026-12-07-sprint/NOVELTY_REVIEW.md",
+  "novelty_dimensions": {
+    "topic": "Local LLM chat on a 4 GB consumer GPU",
+    "angle": "Measured test on the same budget GPU that already runs the channel's local voice",
+    "hook": "Same question typed into local model and cloud model side by side, tokens-per-second counter visible",
+    "lesson": "On 4 GB, model size and quantization decide everything; local is enough for some jobs and clearly not for others",
+    "problem": "Viewers can't tell from spec sheets whether a small GPU gives a usable local AI",
+    "structure": "question → setup → speed per model → quality on identical prompts → where local is enough → verdict",
+    "visual": "Live chat with tokens/s overlay, VRAM usage graph, side-by-side answers, results table",
+    "cta": "Next: put this model behind the agent server (A1) or a comparison episode"
+  },
+  "titles": [
+    "I Ran a Private ChatGPT on a 4 GB GPU",
+    "Can an Old Gaming GPU Run Its Own AI?",
+    "Local AI on a GTX 1650: How Fast Is It Really?",
+    "4 GB of VRAM vs ChatGPT: Same Questions, Real Answers",
+    "Is Local AI Worth It on a Budget GPU?",
+    "The Best AI Model That Fits in 4 GB",
+    "I Stopped Paying for AI Chat for a Week (Local Only)",
+    "Your Old Graphics Card Can Run AI. Should It?",
+    "Private AI at Home: What a 4 GB GPU Can and Can't Do",
+    "Local LLM on Cheap Hardware: Tested"
+  ],
+  "hooks": [
+    {
+      "text": "Same question. Left: a model running on a four-year-old 4 GB graphics card. Right: a cloud model. Watch the speed counter.",
+      "mechanism": "comparison"
+    },
+    {
+      "text": "Can a 4 GB graphics card run its own private AI? I measured it instead of guessing.",
+      "mechanism": "specific question"
+    },
+    {
+      "text": "Everyone says you need a big GPU for local AI. I tried it on the one I already use to make this channel.",
+      "mechanism": "misconception"
+    }
+  ],
+  "pairs": [
+    {
+      "title": "I Ran a Private ChatGPT on a 4 GB GPU",
+      "visual": "GPU close-up with a live chat window; words: 4GB GPU. MY AI.",
+      "mechanism": "visible transformation",
+      "score": 9
+    },
+    {
+      "title": "4 GB of VRAM vs ChatGPT: Same Questions, Real Answers",
+      "visual": "Split screen two answers, measured tokens/s labels (only after measurement); words: LOCAL vs CLOUD",
+      "mechanism": "comparison",
+      "score": 9
+    },
+    {
+      "title": "Is Local AI Worth It on a Budget GPU?",
+      "visual": "Budget GPU on a scale against a monthly subscription icon; words: WORTH IT?",
+      "mechanism": "decision",
+      "score": 8
+    }
+  ],
+  "selected_hook": "Same question. Left: a model running on a four-year-old 4 GB graphics card. Right: a cloud model. Watch the speed counter.",
+  "claims": [
+    {
+      "id": "C16-C1",
+      "wording": "This test runs on the owner's GTX 1650 with 4 GB of VRAM.",
+      "evidence_class": "OWN_OBSERVED",
+      "source_ref": "NINFA content/CONTENT_STATUS.md (GTX 1650 4 GB used for local voice inference) + on-screen nvidia-smi capture (to capture)",
+      "scope": "Owner's card",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C2",
+      "wording": "Ollama supports NVIDIA GPUs with compute capability 5.0 and newer drivers.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.ollama.com/gpu (checked 2026-12-07)",
+      "scope": "Docs list GTX 1650 Ti explicitly; confirm the owner's exact card is detected on screen; driver version must match docs on recording day",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C3",
+      "wording": "Model [name, quantization] generates [X] tokens/s on this card.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending measurement",
+      "scope": "Per model/quantization/context length; no number before measuring",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C4",
+      "wording": "On [N] identical prompts, the local model's answers were [judgement] versus the cloud model.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending side-by-side test with published prompt list",
+      "scope": "Small prompt set; opinion clearly labeled",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C5",
+      "wording": "Local inference keeps prompts on the machine; it does not by itself make the setup secure.",
+      "evidence_class": "ILLUSTRATIVE",
+      "source_ref": "Own explanation",
+      "scope": "Conceptual",
+      "reviewed": false
+    }
+  ],
+  "promise": "You'll see exactly how fast and how good a private local AI is on a 4 GB GPU, and which jobs it's actually enough for.",
+  "payoff": "Measured tokens/s per model, side-by-side answers on the same prompts, and a clear 'use local for / don't use local for' verdict.",
+  "duration_rationale": "Setup + 3 models + quality comparison; 10-13 min if each model segment adds a new data point.",
+  "primary_metric": "Average view duration and percentage viewed (does measured data hold attention)",
+  "hypothesis": "A measured, side-by-side format with a live speed counter holds attention better than the channel's tutorial format.",
+  "knowledge_review": {
+    "status": "REVIEWED_RELEVANT",
+    "summary": "The internal knowledge base contains no local-inference measurement for this kind of hardware; a previous feasibility check on a different machine without a usable GPU was inconclusive. The episode would therefore produce new first-hand evidence. Public tool facts come from current official documentation.",
+    "disclosure_status": "PENDING"
+  }
+}

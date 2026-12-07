@@ -1,6 +1,6 @@
 # Preflight receipt — sprint 2026-12-07
 
-Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 2026-12-07T16:09:37-05:00
+Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 2026-12-07T16:12:46-05:00
 
 ## Validator self-test
 ```
@@ -31,8 +31,6 @@ Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 20
 {
   "ok": false,
   "errors": [
-    "missing script_ref",
-    "missing storyboard_ref",
     "missing rights_review_ref",
     "missing editorial_review_ref",
     "novelty unresolved",
@@ -50,8 +48,6 @@ Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 20
 {
   "ok": false,
   "errors": [
-    "missing script_ref",
-    "missing storyboard_ref",
     "missing rights_review_ref",
     "missing editorial_review_ref",
     "novelty unresolved",
@@ -65,4 +61,4 @@ Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 20
 ```
 
 ## Reading
-Agent-completable structural fields pass. Remaining blockers are human gates by design (novelty confirmation, claim review, promise/rights/editorial review, knowledge disclosure review); C15 and C16 also lack script/storyboard. Even STRUCTURALLY_READY would not be semantic approval or publish authority.
+All three briefs now carry script and storyboard refs. Agent-completable structural fields pass. Remaining blockers are human gates by design: rights and editorial review refs, novelty confirmation, claim review, promise/rights/editorial status, knowledge disclosure review. Even STRUCTURALLY_READY would not be semantic approval or publish authority.

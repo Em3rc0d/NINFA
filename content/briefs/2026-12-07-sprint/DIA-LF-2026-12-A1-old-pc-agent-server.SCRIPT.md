@@ -23,7 +23,7 @@ Markers: `[REAL]` must be a capture from the owner's machine · `[TBD]` measured
 | 9:30–10:00 Verdict | "Does it automate?" | YES / PARTLY / NOT YET from the run | Brand verdict card | Next episode |
 | 10:00–10:20 Bridge | "What next?" | Next: full control from the phone | End screen → A2 | — |
 
-Duration rationale: ~850 words narration; runtime follows demo footage (target 9–11 min). Captions: full English captions; on-screen commands at mobile-readable size. Audio: owner-approved natural voice policy; no music under commands. CTA: one — next episode.
+Duration rationale: ~630 words of narration drafted (excluding [TBD] lines still to fill); runtime is driven by live demo footage (target 9–11 min, cut rather than pad). Captions: full English captions; on-screen commands at mobile-readable size. Audio: owner-approved natural voice policy; no music under commands. CTA: one — next episode.
 
 ## Narration
 

@@ -65,5 +65,5 @@ Openings:
 - Duration rationale: Setup + 3 models + quality comparison; 10-13 min if each model segment adds a new data point.
 - Primary metric: Average view duration and percentage viewed (does measured data hold attention)
 - Hypothesis: A measured, side-by-side format with a live speed counter holds attention better than the channel's tutorial format.
-- Script / storyboard: see refs in JSON (A1 has DRAFT v2; others not yet written).
+- Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.
 - Preflight: BLOCKED on human gates only — see `PREFLIGHT_RECEIPT.md`.

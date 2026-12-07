@@ -65,8 +65,8 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: ~800 words narration plus live demo footage; 9-12 min if the demo beats carry real state changes. Cut rather than pad.
+- Duration rationale: ~630 words of drafted narration plus live demo footage; 9-12 min if the demo beats carry real state changes. Cut rather than pad.
 - Primary metric: First-30-second retention (vs channel baseline: ~30 s average view on predecessor)
 - Hypothesis: Opening on the finished result (notification + reveal) raises first-30s retention versus the predecessor's opening, at similar CTR from the sequel framing.
-- Script / storyboard: see refs in JSON (A1 has DRAFT v2; others not yet written).
+- Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.
 - Preflight: BLOCKED on human gates only — see `PREFLIGHT_RECEIPT.md`.

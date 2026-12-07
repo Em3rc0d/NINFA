@@ -56,6 +56,7 @@ Openings:
 | C15-C3 | Tailscale Funnel exposes a local port to the public internet over HTTPS; anyone with the URL can access it, and it must be enabled by a tailnet admin. | EXTERNAL_REPORTED | https://tailscale.com/docs/features/tailscale-funnel and https://tailscale.com/docs/use-cases/application-testing/share-local-dev-server-with-internet (checked 2026-12-07) | Personal plan is non-commercial use | no |
 | C15-C4 | Each option worked / failed on our app as shown, including a test from mobile data. | HYPOTHESIS | Pending live tests | Owner's app and network | no |
 | C15-C5 | A container that runs locally still needs edge routing, TLS, DNS and secrets to be a public service. | ILLUSTRATIVE | Own explanation + on-screen diagram | Conceptual; not a benchmark | no |
+| C15-C6 | A permanent hostname through a named tunnel needs a Cloudflare account and a domain whose DNS is on Cloudflare. | EXTERNAL_REPORTED | Secondary: https://flaviocopes.com/cloudflare-tunnel/ (2026-09-22); Cloudflare docs state quick tunnels need no account or domain. Replace with a primary Cloudflare source before G6. | Recheck on recording day | no |
 
 ## G4 Promise lock (proposed)
 - Selected pair: #0 — Your App Works on Localhost — Now Put It Online for $0 / localhost:3000 in a browser bar, arrow to a phone showing the live app; words: LOCALHOST → LIVE
@@ -68,5 +69,5 @@ Openings:
 - Duration rationale: Three live setups plus a decision table; 8-11 min. Each option must change the viewer's decision or be cut.
 - Primary metric: Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short
 - Hypothesis: A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.
-- Script / storyboard: see refs in JSON (A1 has DRAFT v2; others not yet written).
+- Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.
 - Preflight: BLOCKED on human gates only — see `PREFLIGHT_RECEIPT.md`.

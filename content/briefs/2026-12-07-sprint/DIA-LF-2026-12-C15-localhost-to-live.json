@@ -5,8 +5,8 @@
   "format": "LONG_FORM",
   "novelty_status": "PENDING",
   "selected_pair": 0,
-  "script_ref": "",
-  "storyboard_ref": "",
+  "script_ref": "content/briefs/2026-12-07-sprint/DIA-LF-2026-12-C15-localhost-to-live.SCRIPT.md#narration",
+  "storyboard_ref": "content/briefs/2026-12-07-sprint/DIA-LF-2026-12-C15-localhost-to-live.SCRIPT.md#timed-storyboard-g5",
   "rights_review_ref": "",
   "editorial_review_ref": "",
   "promise_review": "PENDING",
@@ -123,6 +123,14 @@
       "evidence_class": "ILLUSTRATIVE",
       "source_ref": "Own explanation + on-screen diagram",
       "scope": "Conceptual; not a benchmark",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C6",
+      "wording": "A permanent hostname through a named tunnel needs a Cloudflare account and a domain whose DNS is on Cloudflare.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "Secondary: https://flaviocopes.com/cloudflare-tunnel/ (2026-09-22); Cloudflare docs state quick tunnels need no account or domain. Replace with a primary Cloudflare source before G6.",
+      "scope": "Recheck on recording day",
       "reviewed": false
     }
   ],

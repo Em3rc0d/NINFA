@@ -1,6 +1,8 @@
 # MK1 Status — Production Validated
 
-Status: **ACTIVE**
+Status: **MK1 OPEN — audience gate not passed**
+
+Reconciled: 2026-12-07. This is a phase/evidence assessment, not authorization to resume or scale production.
 Phase: **Distribution + Audience Learning**
 
 ## What MK1 proved
@@ -45,13 +47,18 @@ Validated:
 - Pictory vs local workflow comparison,
 - uploaded/prepared for publication.
 
-### Video 003 — next
-**I Gave an AI Agent 100 Real Tasks — Here’s Where It Failed**
+### Video 003 — voiceover production candidate
+**600 Real Business Tasks Exposed AI Agents — Here’s Where They Break**
 
-Critical rule:
-- define the task set and scoring rubric before running the experiment,
-- report PASS / PARTIAL / FAIL from actual evidence,
-- do not freeze a failure count or result-based thumbnail before the run exists.
+The proposed fresh 100-task API benchmark was retired. The episode analyzes public Zapier AutomationBench evidence and attributes observed outcomes to the published run, not to NINFA. See the [production package](../content/video-003/PRODUCTION_PACKAGE_V1.md) and [content register](../content/CONTENT_STATUS.md). Final narration and publication have not been independently verified.
+
+### Subsequent engineering evidence
+
+- S01: local timezone ambiguity fixture and native 1080p review renderer.
+- S03: local SQLite crash/restart experiment and native 1080p review renderer; 6 versus 4 recorded actions under the bounded test.
+- Later Kokoro and crash-recovery video renders have been reported, but exact artifacts, release receipts and distribution outcomes remain to be reconciled.
+
+See [December reconciliation](MK1_RECONCILIATION_2026-12-07.md).
 
 ## Current bottleneck
 

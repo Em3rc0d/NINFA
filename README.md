@@ -34,7 +34,7 @@ A separate [Motion v1.3 local AV finisher](tools/motion-v13/README.md) can reuse
 
 **S01 Motion V2 (review-only):** [native-1080p offline renderer, evidence and 19-check technical QA](tools/motion-s01-v2/README.md). This is an **18s visual review with original UI SFX, not approved narration or a published Short**; the [S01 motion decision receipt](docs/contracts/decisions/S01_MOTION_V2_LOCAL_RENDER_2026-10-30.md) keeps release fail-closed.
 
-**Latest review-only Short:** [S03 — I Crashed My Automation at Step 2](content/shorts/2026-11-01-crash-recovery/STORYBOARD.md) is a source-backed local crash/restart demonstration with [replay evidence](experiments/crash-recovery/evidence.json) and [native 1080p motion source](tools/motion-s03/README.md). Technical QA passed; narration, mobile QA and publication remain BLOCKED.
+**S03 local technical review (2026-11-01):** [S03 — I Crashed My Automation at Step 2](content/shorts/2026-11-01-crash-recovery/STORYBOARD.md) is a source-backed local crash/restart demonstration with [replay evidence](experiments/crash-recovery/evidence.json) and [native 1080p motion source](tools/motion-s03/README.md). The archived preview passed technical QA; release approval for that exact artifact is not recorded. See the [current content register](content/CONTENT_STATUS.md) for later reported production work and outstanding verification.
 
 ## North star
 
@@ -83,11 +83,11 @@ Paid tooling may enter the stack only when it earns its seat through measurable 
 2. **Video 002 — complete / uploaded**
    - *I Replaced a Paid AI Video Editor With Free Tools — Here’s What Happened*
    - Pictory vs local NINFA workflow.
-3. **Video 003 — next production**
-   - *I Gave an AI Agent 100 Real Tasks — Here’s Where It Failed*
-   - First external stress-test episode; results must be measured before packaging claims are finalized.
+3. **Video 003 — voiceover production candidate**
+   - *600 Real Business Tasks Exposed AI Agents — Here’s Where They Break*
+   - Public AutomationBench evidence analysis, not a new NINFA-run benchmark. See the [production package](content/video-003/PRODUCTION_PACKAGE_V1.md). Final narration, editorial QA and publication are not verified.
 
-See [content/CONTENT_STATUS.md](content/CONTENT_STATUS.md).
+See [content/CONTENT_STATUS.md](content/CONTENT_STATUS.md) and the [2026-12-07 reconciliation](docs/MK1_RECONCILIATION_2026-12-07.md) for the evidence boundary, recent reported renders and unresolved distribution checks.
 
 ## Distribution loop
 

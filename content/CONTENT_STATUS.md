@@ -1,6 +1,8 @@
 # Content Status
 
-Status date: 2026-10-02
+Status date: 2026-12-07
+
+This register distinguishes repository-verified evidence, historically recorded uploads, and reported media renders whose exact artifacts have not been re-audited. A technical pass is not publication approval.
 
 ## Voice engine — VALIDATED / PRODUCTION-CANDIDATE
 
@@ -75,6 +77,24 @@ Allowed truthful formulations:
 - “Zapier tested agents across realistic business workflows”
 - “The published trace/result shows…”
 - “I reconstructed this example from published benchmark data”
+
+## Local experiment and production register
+
+| Item | Evidence / production state | Distribution state |
+|---|---|---|
+| S01 — timezone ambiguity | Repository-verified local Python fixture; native 1080p 18s visual review; 19/19 archived technical checks | Exact preview remains review-only; final narration, captions and approval not recorded |
+| S03 — crash recovery | Repository-verified local Python/SQLite experiment; 12/12 archived experiment tests and 27/27 archived preview QA checks | Exact 18s preview remains review-only; later publication status not independently verified |
+| Crash recovery long-form (2026-11-03) | Reported 2:58 English 1080p review render with subtitles and 19/19 technical checks; final artifact and receipt not re-audited | No publication confirmation |
+| Native Kokoro vertical long-form test (2026-11-11) | Reported 3:09 English vertical 1080p review render; 14 segments; artifact and source package not re-audited | Editorial review / distribution unverified |
+| Cloud reliability Short (2026-11-11) | Reported 32s English vertical 1080p review render; artifact and source package not re-audited | Distribution unverified |
+
+Sources for repository-verifiable items:
+- [S01 evidence](../experiments/timezone-ambiguity/evidence.json) and [motion V2](../tools/motion-s01-v2/README.md).
+- [S03 evidence](../experiments/crash-recovery/evidence.json) and [storyboard / exact preview gates](shorts/2026-11-01-crash-recovery/STORYBOARD.md).
+
+S03 scope: 6 recorded actions / 2 repeats without checkpoints; 4 actions / 0 repeats with transactional local SQLite checkpoints. No AI model or remote provider was tested; this does not prove external exactly-once processing.
+
+Reported later renders are continuity records, not certified release receipts. Do not infer publication or count them as independent validated episodes without artifact and platform evidence.
 
 ## Priority queue after Video 003
 

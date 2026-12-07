@@ -12,12 +12,12 @@ Status: **MK1 active queue**
    - Pillar: Replace / Compare / Decide
    - Status: complete / uploaded.
 
-## Next locked experiment
+## Next production candidate
 
-3. **I Gave an AI Agent 100 Real Tasks — Here’s Where It Failed**
+3. **600 Real Business Tasks Exposed AI Agents — Here’s Where They Break**
    - Pillar: Experiments & Stress Tests
-   - Status: topic locked; experiment design required before result-based packaging.
-   - Must measure PASS / PARTIAL / FAIL, failure modes, human rescue, cost/time and category differences.
+   - Status: external evidence analysis; narration and release not verified.
+   - Retired the original fresh 100-task run; see [production package](video-003/PRODUCTION_PACKAGE_V1.md). Attribute results to published source and scope.
 
 ## Priority queue
 
@@ -48,11 +48,7 @@ Status: **MK1 active queue**
 
 ## Packaging rule
 
-For selected long-form videos:
-- create multiple title hypotheses,
-- create materially different thumbnail concepts,
-- maximize curiosity without breaking the promise,
-- never freeze a measured result before running the experiment.
+For every new video apply [V3](../docs/GROWTH_VIDEO_PLAYBOOK_V3.md) and the [brief](templates/VIDEO_GROWTH_BRIEF.md). All backlog titles are working hypotheses, not claims of completed builds or verified demand. Revalidate novelty against actual content history before selecting.
 
 ## Locking criteria
 

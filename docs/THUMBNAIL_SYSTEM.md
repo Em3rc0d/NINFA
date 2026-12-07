@@ -1,6 +1,6 @@
 # Thumbnail System — Does It Automate?
 
-Status: DRAFT v0.1
+Status: ACTIVE CREATIVE WORKFLOW — V3 (2026-12-07). Frozen brand identity remains authoritative. See [growth playbook](GROWTH_VIDEO_PLAYBOOK_V3.md).
 
 ## Objective
 
@@ -69,9 +69,9 @@ For every long-form video:
    - credibility,
    - emotional/stakes signal,
    - mobile readability.
-5. Publish the best combination.
-6. Use YouTube title/thumbnail testing when available.
-7. Log CTR and watch-time results back into NINFA analytics.
+5. Lock evidence-backed title/thumbnail/opening promise before final render; inspect actual image at mobile size and verify rights/logo.
+6. After separate owner release approval, use eligible YouTube Studio A/B tests (up to three materially distinct titles, thumbnails or combinations; watch-time outcome). Not available for Shorts. Do not interrupt a running test without logged reason.
+7. Log CTR, watch-time outcomes and retention with exposure/window context; no winner if evidence is insufficient.
 
 ## Relationship between title and thumbnail
 
@@ -80,10 +80,12 @@ They should complement each other, not duplicate.
 Example:
 
 Title:
-**I Gave an AI Agent 100 Real Tasks — Here's Where It Failed**
+**600 Tasks Reveal Where AI Agents Break**
 
 Thumbnail:
-**FAILED 37%**
+**600 TASKS**
+
+Illustrative packaging for externally attributed AutomationBench evidence; do not imply a NINFA-run benchmark or invent a failure percentage.
 
 ## Face policy
 

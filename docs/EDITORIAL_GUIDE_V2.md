@@ -1,6 +1,6 @@
 # Does It Automate? — Editorial Guide V2
 
-Date: 2026-12-07 | Status: PROPOSED MK1 EDITORIAL EXTENSION / OWNER REVIEW PENDING
+Date: 2026-12-07 | Status: ADOPTED EDITORIAL FOUNDATION / 2026-12-07 GROWTH DIRECTION
 
 ## 1. Authority and purpose
 
@@ -8,7 +8,7 @@ NINFA is the internal production engine; Does It Automate? is the public English
 
 The goal is to turn real engineering evidence into engaging, useful, differentiated media that compounds viewer trust and learning. A technically valid render is not necessarily a compelling story.
 
-Authority: [frozen brand](BRAND_IDENTITY.md), [channel thesis](CHANNEL_THESIS.md), [editorial labels](EDITORIAL_LABELS_2026-10-30.md), [motion contract](contracts/DOES_IT_AUTOMATE_SHORTS_MOTION_V1.md), [distribution policy](DISTRIBUTION_STRATEGY.md). This extension proposes creative and editorial preflight, not a schema migration or publishing permission. The existing contracts win in a conflict.
+Authority: [frozen brand](BRAND_IDENTITY.md), [channel thesis](CHANNEL_THESIS.md), [editorial labels](EDITORIAL_LABELS_2026-10-30.md), [motion contract](contracts/DOES_IT_AUTOMATE_SHORTS_MOTION_V1.md), [distribution policy](DISTRIBUTION_STRATEGY.md). This foundation is operational editorial policy, supplemented by [Growth & Video Production Playbook V3](GROWTH_VIDEO_PLAYBOOK_V3.md); it does not grant publishing permission. The existing contracts win in a conflict.
 
 Public labels: Experiments, Builds, Breakdowns. No Field Tests series name. Official logo only; never redraw it. Preserve English-language audience and brand. Four editorial pillars and their existing planning bands remain: Build & Automate (40–45%), Experiments & Stress Tests (25–30%), Replace / Compare / Decide (15–20%), Business & Economics (10–15%). Bands are planning hypotheses, not measured demand; choose a normalized mix totaling 100% for each planning cycle.
 
@@ -129,6 +129,6 @@ Review at most three new hypotheses per cycle; decisions RETAIN / REVISE / REJEC
 
 ## 12. Adoption and limitations
 
-Owner review of this proposed guide is pending. No runtime/schema changes, no new content runs, no analytics refresh, no certification of improved retention or growth. First adoption step: reconcile the novelty ledger, apply this checklist to one candidate, obtain editorial review, and collect comparable audience evidence after authorized release. Promotion into mandatory automation gates requires a separately approved contract and evaluation.
+The owner authorized stronger packaging and a mandatory future-video pipeline on 2026-12-07. V3 supplies the operational gates. No new content runs, analytics refresh or certification of improved retention or growth resulted from adopting the editorial direction. First adoption step: reconcile the novelty ledger, apply this checklist to one candidate, obtain editorial review, and collect comparable audience evidence after authorized release. The V3 structural preflight is a bounded offline aid, not semantic certification or release authority.
 
 Related: [audience-learning receipt](MK1_AUDIENCE_LEARNING_2026-10-30.md), [cross-profile media transfer](contracts/SOCIAL_SKILLS_MEDIA_ADAPTER_2026-10-12.md), [premium media QA](contracts/PREMIUM_POST_MEDIA_QA_2026-10-12.md), [December reconciliation](MK1_RECONCILIATION_2026-12-07.md).

@@ -79,6 +79,8 @@ Shorts are secondary distribution and should usually originate from long-form ex
 
 **Maximum curiosity without breaking the promise.**
 
+Aggressive, truthful growth packaging is required for every new video: [V3 playbook](GROWTH_VIDEO_PLAYBOOK_V3.md). Choose high-stakes, specific and emotionally salient angles; suspense and dramatized presentation are welcome when clearly scoped. No invented facts, fake metrics, fake screenshots or unfulfilled promises. Design provisional packaging before scripting; lock evidence-backed packaging before final rendering.
+
 Use aggressive titles, thumbnails and first-five-second hooks when the underlying experiment fulfills them.
 
 Never fabricate:

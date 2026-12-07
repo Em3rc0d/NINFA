@@ -71,7 +71,9 @@ See [docs/CHANNEL_THESIS.md](docs/CHANNEL_THESIS.md).
 
 ## Editorial guide
 
-[Editorial Guide V2 — proposed MK1 extension](docs/EDITORIAL_GUIDE_V2.md) consolidates audience-demand mining, diversified narrative mechanisms, semantic novelty, evidence classification, proof-of-work, packaging, audiovisual judgment and objective-specific audience learning. It transfers general editorial methods, not other brands' identities or publication authority. The frozen brand and existing contracts remain authoritative.
+[Editorial Guide V2 — editorial foundation](docs/EDITORIAL_GUIDE_V2.md) consolidates audience-demand mining, diversified narrative mechanisms, semantic novelty, evidence classification, proof-of-work, packaging, audiovisual judgment and objective-specific audience learning. It transfers general editorial methods, not other brands' identities or publication authority. The frozen brand and existing contracts remain authoritative.
+
+**Required for new video jobs:** [Growth & Video Production Playbook V3](docs/GROWTH_VIDEO_PLAYBOOK_V3.md), [per-video brief](content/templates/VIDEO_GROWTH_BRIEF.md) and [offline growth preflight](tools/growth-preflight/README.md). Package first, validate proof, lock promise and retention beats before final production. Growth outcomes are not guaranteed.
 
 ## Production stack proven in MK1
 

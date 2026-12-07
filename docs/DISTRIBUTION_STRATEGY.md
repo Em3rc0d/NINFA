@@ -1,6 +1,6 @@
 # Distribution Strategy
 
-Status: **ACTIVE v1**
+Status: **ACTIVE v3 growth workflow (2026-12-07)**. See [growth playbook](GROWTH_VIDEO_PLAYBOOK_V3.md).
 
 ## Objective
 
@@ -86,11 +86,7 @@ Use views as a distribution signal, not as the sole measure of content quality.
 
 ## Packaging
 
-For important long-form uploads:
-- generate multiple title hypotheses,
-- generate multiple materially different thumbnail concepts,
-- use YouTube A/B testing when available,
-- avoid changing packaging reactively before enough impressions exist.
+For every new long-form video: 10 title hypotheses, 3 distinct title/thumbnail pairs, 3–5 opening hooks, one locked promise and retained alternatives. For Shorts: at least 3 title/first-frame concepts and 3 opening hooks; cover where supported, first frame is primary in-feed. Native Studio A/B testing is for eligible long-form, not Shorts. Use watch-time winner when available; retain inconclusive results. No blind title swaps or duplicate uploads.
 
 ## Diagnostic framework
 
@@ -98,13 +94,13 @@ For important long-form uploads:
 Likely distribution/history/topic-fit problem.
 
 ### Impressions + low CTR
-Packaging problem: title/thumbnail.
+Investigate packaging, audience/traffic-source mix and relevance; low CTR alone is not causal proof.
 
 ### Clicks + early drop
-Hook/promise mismatch.
+Investigate hook/promise mismatch, pacing, delivery and audience mix.
 
 ### Strong first 30 seconds + later drop
-Pacing/story/value-density problem.
+Investigate pacing/story/value density and the specific retention dips.
 
 ### Strong retention + poor next-video flow
 Internal-linking / channel-sequencing problem.
@@ -127,7 +123,7 @@ Aggressive hooks are encouraged when truthful.
 Current sequence:
 1. local AI video factory,
 2. paid vs local video workflow,
-3. AI agent × 100 real tasks,
+3. analysis of 600 publicly scored AutomationBench tasks (external evidence),
 4. n8n vs AI agents,
 5. low-cost AI employee,
 6. automations businesses may actually pay for.

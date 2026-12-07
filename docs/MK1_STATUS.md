@@ -60,6 +60,10 @@ The proposed fresh 100-task API benchmark was retired. The episode analyzes publ
 
 See [December reconciliation](MK1_RECONCILIATION_2026-12-07.md).
 
+## Growth execution direction — 2026-12-07
+
+The owner authorized aggressive truthful packaging and a repeatable future-video workflow. [V3](GROWTH_VIDEO_PLAYBOOK_V3.md) makes packaging, first-frame/retention architecture and growth review mandatory for new jobs. MK1 remains open: no fresh audience outcomes or automatic publication authority are implied.
+
 ## Current bottleneck
 
 Production feasibility is no longer the primary unknown.

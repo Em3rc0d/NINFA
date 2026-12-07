@@ -4,6 +4,8 @@
 
 NINFA is the internal production and learning engine behind the public English-language YouTube brand **Does It Automate?**.
 
+For agents working on new videos, start with [AGENTS.md](AGENTS.md). It defines mandatory knowledge retrieval, editorial packaging and review gates.
+
 ## Current phase
 
 **MK1 — Production validated; distribution and audience-learning phase**

@@ -69,6 +69,10 @@ Target automation remains **90–95% of production operations**, with a human ed
 
 See [docs/CHANNEL_THESIS.md](docs/CHANNEL_THESIS.md).
 
+## Editorial guide
+
+[Editorial Guide V2 — proposed MK1 extension](docs/EDITORIAL_GUIDE_V2.md) consolidates audience-demand mining, diversified narrative mechanisms, semantic novelty, evidence classification, proof-of-work, packaging, audiovisual judgment and objective-specific audience learning. It transfers general editorial methods, not other brands' identities or publication authority. The frozen brand and existing contracts remain authoritative.
+
 ## Production stack proven in MK1
 
 Script → scene manifest → local Kokoro narration → real evidence / browser captures / diagrams / motion graphics → FFmpeg assembly → captions → QA → YouTube.

@@ -96,6 +96,23 @@ S03 scope: 6 recorded actions / 2 repeats without checkpoints; 4 actions / 0 rep
 
 Reported later renders are continuity records, not certified release receipts. Do not infer publication or count them as independent validated episodes without artifact and platform evidence.
 
+## Platform-observed items (YouTube Studio, owner screenshots, 2026-12-07)
+
+Evidence level: **platform-observed, partial.** Source: owner's YouTube Studio mobile screenshots shared on 2026-12-07 (~14:33–14:37 America/Lima). Titles may be truncated by the app (`…`). Video IDs/URLs were not captured, so these items do **not** yet meet the "platform-verified" level of the [December reconciliation](../docs/MK1_RECONCILIATION_2026-12-07.md). Linking them to the reported renders above is UNKNOWN. Metrics are point-in-time and not matched analytics windows.
+
+| Item (as shown) | Observed | Format | Views at observation | Notes |
+|---|---|---|---|---|
+| *Turn Your Old PC Into a Home Server — Deploy You…* | Published 2026-11-08; visibility Public | Long-form, 5:57 | 200 (since published); watch time 1.7 h | Best long-form in the 28-day window; ≈30 s average view implied (1.7 h / 200) |
+| *I Built My Own Cloud…* (thumbnail "CAN I TRUST IT? · MY OWN CLOUD") | "3 weeks ago" | Long-form, 7:15 | 88 | Exact date UNKNOWN |
+| *I Bu…* (third card, title truncated) | Shown next to the two above | UNKNOWN | 46 | Title UNKNOWN |
+| *Your App Works on Localh…* | Listed in top content, last 28 days | Vertical thumbnail; Short or long-form UNKNOWN | 230 (last 28 days) | Highest-viewed item in the window |
+| *5 Boring Automations Busines…* | "First 5 hours 56 minutes" → published 2026-12-07 | Vertical thumbnail | 8 | Possible overlap/supersession with priority-queue item 3 below — UNKNOWN |
+| *Your First Automation: A Checklist From Idea to Running Every Day* | "5 hours ago" → published 2026-12-07 | UNKNOWN | UNKNOWN | Thumbnail shows PASS/FAIL checks and "loud failures" |
+
+Channel snapshot at the same observation: 4 subscribers; 2.2K lifetime views; last 28 days (Nov 9 – Dec 6, 2026): 999 views (705 Shorts / 294 videos), 4.0 watch hours, +2 subscribers; published in the window: 8 videos, 7 Shorts; traffic: Shorts feed 54.2%, YouTube search 21.0%, browse features 11.1%, other YouTube features 6.2%, other 7.4%; monthly audience 326, of which new viewers 98.2%. Studio notes that views and watch time now include TV co-views.
+
+Next verification: capture video IDs/URLs and exact publish dates in Studio, then match each item to its source package and release approval (or record it as published without a repository receipt).
+
 ## Priority queue after Video 003
 
 1. **n8n vs AI Agents: What Should You Learn Now?**

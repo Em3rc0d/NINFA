@@ -62,7 +62,7 @@ Openings:
 | C15-C9 | Tailscale Serve shares a local service only within the tailnet; Funnel publishes it to the public internet (only on ports 443, 8443 and 10000, over TLS). | EXTERNAL_REPORTED | https://tailscale.com/docs/features/tailscale-serve and https://tailscale.com/docs/features/tailscale-funnel (checked 2026-12-07) | Funnel requires the funnel node attribute in the tailnet policy | no |
 | C15-C10 | A Cloudflare Tunnel's DNS record is independent of the tunnel: if the tunnel stops, the record stays and visitors see an error, so clean-up means removing both. | EXTERNAL_REPORTED | https://developers.cloudflare.com/tunnel/concepts/routing/ (checked 2026-12-07) | Locally-managed tunnels | no |
 | C15-C11 | Dev servers such as Vite expose the app on the local network with a host option. | EXTERNAL_REPORTED | https://vite.dev/config/server-options.html#server-host (checked 2026-12-07) | --host listens on all addresses (LAN and public). On WSL2, host: true alone is not enough to reach it from the LAN — relevant to the owner's Windows+WSL setup | no |
-| C15-C12 | Each tunnel adds a hop through the provider's network; extra latency is small for demos. | HYPOTHESIS | Pending measured round-trip times on screen | Owner's network; cut if not measured | no |
+| C15-C12 | Each tunnel adds a hop through the provider's network; extra latency is small for demos. | HYPOTHESIS | Pending measured round-trip times on screen | CUT from script v3 (2026-12-07 cut pass): not measured. Restore only with measured round-trip times. | no |
 
 ## G4 Promise lock (proposed)
 - Selected pair: #0 — Your App Works on Localhost — Now Put It Online for $0 / localhost:3000 in a browser bar, arrow to a phone showing the live app; words: LOCALHOST → LIVE
@@ -72,7 +72,7 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: ~1,390 words of narration (review render 8:02 incl. holds); live demos expected to bring it to 9-10 min. Each option must change the viewer's decision or be cut.
+- Duration rationale: ~1,300 words of narration after the cut pass (review render 7:36 incl. holds); the three live demos must carry it to 8:30-10 min. If demos run short, restore content only where it changes the viewer's decision.
 - Primary metric: Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short
 - Hypothesis: A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.
 - Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.

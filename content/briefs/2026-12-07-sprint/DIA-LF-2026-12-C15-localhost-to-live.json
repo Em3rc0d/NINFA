@@ -178,13 +178,13 @@
       "wording": "Each tunnel adds a hop through the provider's network; extra latency is small for demos.",
       "evidence_class": "HYPOTHESIS",
       "source_ref": "Pending measured round-trip times on screen",
-      "scope": "Owner's network; cut if not measured",
+      "scope": "CUT from script v3 (2026-12-07 cut pass): not measured. Restore only with measured round-trip times.",
       "reviewed": false
     }
   ],
   "promise": "You'll know which free way to put a localhost app online fits your case — quick demo, webhook testing, or something that stays up — and the catch of each.",
   "payoff": "Three options demonstrated live on the same app from a phone, with the observed catch for each and a one-screen decision table.",
-  "duration_rationale": "~1,390 words of narration (review render 8:02 incl. holds); live demos expected to bring it to 9-10 min. Each option must change the viewer's decision or be cut.",
+  "duration_rationale": "~1,300 words of narration after the cut pass (review render 7:36 incl. holds); the three live demos must carry it to 8:30-10 min. If demos run short, restore content only where it changes the viewer's decision.",
   "primary_metric": "Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short",
   "hypothesis": "A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.",
   "knowledge_review": {

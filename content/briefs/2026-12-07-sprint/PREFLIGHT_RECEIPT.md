@@ -1,6 +1,6 @@
 # Preflight receipt — sprint 2026-12-07 (long-form revision)
 
-Base: main @ e1137dc6dd0b259ab0c2faaa54f490466e0ff32a · Node v22.23.5 · run 2026-12-07T22:25:08-05:00 (ledger verification update)
+Base: main @ 3e9feebfa81c672d52b4eb8a9e437e41212e728c · Node v22.23.5 · run 2026-12-07T22:42:25-05:00 (cut pass)
 
 ## Validator self-test
 ```

@@ -72,7 +72,7 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: ~1,450 words of narration (review render 8:27 incl. holds); owner captures and measured results expected to bring it to 9-11 min. Length comes from how-to substance (setup, security, maintenance), not padding.
+- Duration rationale: ~1,430 words of narration after the cut pass (review render 8:25 incl. holds); owner captures and measured results expected to bring it to 9-11 min.
 - Primary metric: First-30-second retention (vs channel baseline: ~30 s average view on predecessor)
 - Hypothesis: Opening on the finished result (notification + reveal) raises first-30s retention versus the predecessor's opening, at similar CTR from the sequel framing.
 - Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.

@@ -144,8 +144,8 @@
       "id": "A1-C8",
       "wording": "Docker offers a rootless mode that runs the daemon and containers as a non-root user; Podman can run rootless.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "https://docs.docker.com/engine/security/rootless/ (checked 2026-12-07); Podman: not re-checked in this session; verify on recording day",
-      "scope": "Feature availability depends on distro/kernel",
+      "source_ref": "https://docs.docker.com/engine/security/rootless/ and Podman rootless (Red Hat / SUSE docs, e.g. https://documentation.suse.com/smart/container/html/rootless-podman/index.html) (checked 2026-12-07)",
+      "scope": "Feature availability depends on distro/kernel; subuid/subgid setup may be required",
       "reviewed": false
     },
     {
@@ -160,16 +160,16 @@
       "id": "A1-C10",
       "wording": "A repository rule can require a pull request before changes reach the main branch.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "GitHub protected branches / rulesets docs (not re-checked in this session; verify on recording day)",
-      "scope": "GitHub feature names change; show the current setting on screen",
+      "source_ref": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule and .../managing-rulesets/available-rules-for-rulesets (checked 2026-12-07)",
+      "scope": "Available for public repos on GitHub Free; private repos need a paid plan — check the owner's repo type on screen",
       "reviewed": false
     },
     {
       "id": "A1-C11",
       "wording": "Ubuntu can install security updates automatically via unattended-upgrades.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "Ubuntu Server docs (not re-checked in this session; verify on recording day)",
-      "scope": "Ubuntu LTS server",
+      "source_ref": "https://documentation.ubuntu.com/server/how-to/software/automatic-updates (checked 2026-12-07)",
+      "scope": "unattended-upgrades is installed and enabled by default on Ubuntu Server (security updates, daily); the on-screen step confirms rather than installs",
       "reviewed": false
     },
     {

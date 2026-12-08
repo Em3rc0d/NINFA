@@ -138,8 +138,8 @@
       "id": "C16-C8",
       "wording": "The runner can split a model that does not fit between GPU and CPU, at lower speed.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "Ollama docs/FAQ on GPU/CPU split (not re-checked in this session; verify on recording day)",
-      "scope": "Confirm with ollama ps output on screen",
+      "source_ref": "https://docs.ollama.com/faq (checked 2026-12-07): `ollama ps` PROCESSOR column shows 100% GPU, 100% CPU, or a CPU/GPU split",
+      "scope": "Show the ollama ps output on screen for every model",
       "reviewed": false
     },
     {

@@ -55,7 +55,7 @@ Openings:
 | C16-C5 | Local inference keeps prompts on the machine; it does not by itself make the setup secure. | ILLUSTRATIVE | Own explanation | Conceptual | no |
 | C16-C6 | Ollama serves a local HTTP API by default at http://localhost:11434/api. | EXTERNAL_REPORTED | https://docs.ollama.com/api/introduction (checked 2026-12-07) | Default host; configurable | no |
 | C16-C7 | Rule of thumb: weight memory ≈ parameters × bits per weight ÷ 8 (e.g. 4B at 4-bit ≈ 2 GB), plus extra memory for the context. | ILLUSTRATIVE | Arithmetic approximation; real model sizes shown on screen | Real files are larger (mixed quantization, metadata) | no |
-| C16-C8 | The runner can split a model that does not fit between GPU and CPU, at lower speed. | EXTERNAL_REPORTED | Ollama docs/FAQ on GPU/CPU split (not re-checked in this session; verify on recording day) | Confirm with ollama ps output on screen | no |
+| C16-C8 | The runner can split a model that does not fit between GPU and CPU, at lower speed. | EXTERNAL_REPORTED | https://docs.ollama.com/faq (checked 2026-12-07): `ollama ps` PROCESSOR column shows 100% GPU, 100% CPU, or a CPU/GPU split | Show the ollama ps output on screen for every model | no |
 | C16-C9 | With the network unplugged and Wi-Fi off, the local model still answers. | HYPOTHESIS | Pending on-camera test | Proves no network dependency for that run only | no |
 | C16-C10 | Longer context increases memory use and changes speed on this card. | HYPOTHESIS | Pending measurement (short vs long prompt) | Same model and settings | no |
 

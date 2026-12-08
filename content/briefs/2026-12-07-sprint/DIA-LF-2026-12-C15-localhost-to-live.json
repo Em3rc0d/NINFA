@@ -169,8 +169,8 @@
       "id": "C15-C11",
       "wording": "Dev servers such as Vite expose the app on the local network with a host option.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "Vite CLI docs (not re-checked in this session; verify on recording day)",
-      "scope": "Flag differs per framework; show the one used",
+      "source_ref": "https://vite.dev/config/server-options.html#server-host (checked 2026-12-07)",
+      "scope": "--host listens on all addresses (LAN and public). On WSL2, host: true alone is not enough to reach it from the LAN — relevant to the owner's Windows+WSL setup",
       "reviewed": false
     },
     {

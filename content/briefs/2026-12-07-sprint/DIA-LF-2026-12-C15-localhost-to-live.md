@@ -56,7 +56,13 @@ Openings:
 | C15-C3 | Tailscale Funnel exposes a local port to the public internet over HTTPS; anyone with the URL can access it, and it must be enabled by a tailnet admin. | EXTERNAL_REPORTED | https://tailscale.com/docs/features/tailscale-funnel and https://tailscale.com/docs/use-cases/application-testing/share-local-dev-server-with-internet (checked 2026-12-07) | Personal plan is non-commercial use | no |
 | C15-C4 | Each option worked / failed on our app as shown, including a test from mobile data. | HYPOTHESIS | Pending live tests | Owner's app and network | no |
 | C15-C5 | A container that runs locally still needs edge routing, TLS, DNS and secrets to be a public service. | ILLUSTRATIVE | Own explanation + on-screen diagram | Conceptual; not a benchmark | no |
-| C15-C6 | A permanent hostname through a named tunnel needs a Cloudflare account and a domain whose DNS is on Cloudflare. | EXTERNAL_REPORTED | Secondary: https://flaviocopes.com/cloudflare-tunnel/ (2026-09-22); Cloudflare docs state quick tunnels need no account or domain. Replace with a primary Cloudflare source before G6. | Recheck on recording day | no |
+| C15-C6 | Publishing an application through a Cloudflare Tunnel hostname requires a Cloudflare account and a domain on Cloudflare. | EXTERNAL_REPORTED | https://developers.cloudflare.com/tunnel/setup (checked 2026-12-07); quick tunnels need no account or domain | Recheck on recording day | no |
+| C15-C7 | Pages served from http://localhost count as secure contexts; plain http from another host does not, and many browser APIs are restricted to secure contexts. | EXTERNAL_REPORTED | https://developer.mozilla.org/en-US/docs/Web/Security/Secure_contexts and .../features_restricted_to_secure_contexts (checked 2026-12-07) | Show the exact APIs used in the demo app; browser support varies | no |
+| C15-C8 | GitHub signs webhook deliveries with the webhook secret in the X-Hub-Signature-256 header (HMAC-SHA256); receivers should validate it. | EXTERNAL_REPORTED | https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries (checked 2026-12-07) | Header absent if no secret is configured | no |
+| C15-C9 | Tailscale Serve shares a local service only within the tailnet; Funnel publishes it to the public internet (only on ports 443, 8443 and 10000, over TLS). | EXTERNAL_REPORTED | https://tailscale.com/docs/features/tailscale-serve and https://tailscale.com/docs/features/tailscale-funnel (checked 2026-12-07) | Funnel requires the funnel node attribute in the tailnet policy | no |
+| C15-C10 | A Cloudflare Tunnel's DNS record is independent of the tunnel: if the tunnel stops, the record stays and visitors see an error, so clean-up means removing both. | EXTERNAL_REPORTED | https://developers.cloudflare.com/tunnel/concepts/routing/ (checked 2026-12-07) | Locally-managed tunnels | no |
+| C15-C11 | Dev servers such as Vite expose the app on the local network with a host option. | EXTERNAL_REPORTED | https://vite.dev/config/server-options.html#server-host (checked 2026-12-07) | --host listens on all addresses (LAN and public). On WSL2, host: true alone is not enough to reach it from the LAN — relevant to the owner's Windows+WSL setup | no |
+| C15-C12 | Each tunnel adds a hop through the provider's network; extra latency is small for demos. | HYPOTHESIS | Pending measured round-trip times on screen | Owner's network; cut if not measured | no |
 
 ## G4 Promise lock (proposed)
 - Selected pair: #0 — Your App Works on Localhost — Now Put It Online for $0 / localhost:3000 in a browser bar, arrow to a phone showing the live app; words: LOCALHOST → LIVE
@@ -66,7 +72,7 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: Three live setups plus a decision table; 8-11 min. Each option must change the viewer's decision or be cut.
+- Duration rationale: ~1,390 words of narration (review render 8:02 incl. holds); live demos expected to bring it to 9-10 min. Each option must change the viewer's decision or be cut.
 - Primary metric: Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short
 - Hypothesis: A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.
 - Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.

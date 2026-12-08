@@ -131,11 +131,67 @@
       "source_ref": "Pending plug-meter measurement",
       "scope": "Owner tariff; label estimate if not measured",
       "reviewed": false
+    },
+    {
+      "id": "A1-C7",
+      "wording": "Membership in the docker group grants root-level privileges on the host.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.docker.com/engine/install/linux-postinstall/ (checked 2026-12-07)",
+      "scope": "Linux Docker Engine; wording on screen: 'root in disguise'",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C8",
+      "wording": "Docker offers a rootless mode that runs the daemon and containers as a non-root user; Podman can run rootless.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.docker.com/engine/security/rootless/ and Podman rootless (Red Hat / SUSE docs, e.g. https://documentation.suse.com/smart/container/html/rootless-podman/index.html) (checked 2026-12-07)",
+      "scope": "Feature availability depends on distro/kernel; subuid/subgid setup may be required",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C9",
+      "wording": "Topic names on the public ntfy.sh server are public; an unguessable topic name acts as the password unless access control is set up.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.ntfy.sh/ and https://docs.ntfy.sh/terms/ (checked 2026-12-07)",
+      "scope": "Public ntfy.sh service; self-hosting changes this",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C10",
+      "wording": "A repository rule can require a pull request before changes reach the main branch.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule and .../managing-rulesets/available-rules-for-rulesets (checked 2026-12-07)",
+      "scope": "Available for public repos on GitHub Free; private repos need a paid plan — check the owner's repo type on screen",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C11",
+      "wording": "Ubuntu can install security updates automatically via unattended-upgrades.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://documentation.ubuntu.com/server/how-to/software/automatic-updates (checked 2026-12-07)",
+      "scope": "unattended-upgrades is installed and enabled by default on Ubuntu Server (security updates, daily); the on-screen step confirms rather than installs",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C12",
+      "wording": "Most PC firmware has a setting to power on automatically after a power loss; its name varies by manufacturer.",
+      "evidence_class": "OWN_OBSERVED",
+      "source_ref": "Owner BIOS capture on recording day (to capture)",
+      "scope": "Owner's board; generic wording for others",
+      "reviewed": false
+    },
+    {
+      "id": "A1-C13",
+      "wording": "Good first agent tasks are easy to check and easy to undo (tests, one dependency, docs); wait on migrations, production, auth/payments/secrets.",
+      "evidence_class": "ILLUSTRATIVE",
+      "source_ref": "Editorial guidance (opinion), consistent with the brief's approval-before-promotion rule",
+      "scope": "Labelled as advice, not a measured result",
+      "reviewed": false
     }
   ],
   "promise": "By the end you can turn an old PC into a box that runs an AI coding agent unattended, survives disconnects and reboots, keeps the agent's actions contained, and tells you when it's done.",
   "payoff": "Working 4-layer setup shown end to end on the owner's machine, the first real failure and its fix, cost table with measured or labeled values, verdict: Does it automate? [YES/PARTLY/NOT YET].",
-  "duration_rationale": "~630 words of drafted narration plus live demo footage; 9-12 min if the demo beats carry real state changes. Cut rather than pad.",
+  "duration_rationale": "~1,450 words of narration (review render 8:27 incl. holds); owner captures and measured results expected to bring it to 9-11 min. Length comes from how-to substance (setup, security, maintenance), not padding.",
   "primary_metric": "First-30-second retention (vs channel baseline: ~30 s average view on predecessor)",
   "hypothesis": "Opening on the finished result (notification + reveal) raises first-30s retention versus the predecessor's opening, at similar CTR from the sequel framing.",
   "knowledge_review": {

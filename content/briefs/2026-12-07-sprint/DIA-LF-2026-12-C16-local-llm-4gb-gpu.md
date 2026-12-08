@@ -53,6 +53,11 @@ Openings:
 | C16-C3 | Model [name, quantization] generates [X] tokens/s on this card. | HYPOTHESIS | Pending measurement | Per model/quantization/context length; no number before measuring | no |
 | C16-C4 | On [N] identical prompts, the local model's answers were [judgement] versus the cloud model. | HYPOTHESIS | Pending side-by-side test with published prompt list | Small prompt set; opinion clearly labeled | no |
 | C16-C5 | Local inference keeps prompts on the machine; it does not by itself make the setup secure. | ILLUSTRATIVE | Own explanation | Conceptual | no |
+| C16-C6 | Ollama serves a local HTTP API by default at http://localhost:11434/api. | EXTERNAL_REPORTED | https://docs.ollama.com/api/introduction (checked 2026-12-07) | Default host; configurable | no |
+| C16-C7 | Rule of thumb: weight memory ≈ parameters × bits per weight ÷ 8 (e.g. 4B at 4-bit ≈ 2 GB), plus extra memory for the context. | ILLUSTRATIVE | Arithmetic approximation; real model sizes shown on screen | Real files are larger (mixed quantization, metadata) | no |
+| C16-C8 | The runner can split a model that does not fit between GPU and CPU, at lower speed. | EXTERNAL_REPORTED | https://docs.ollama.com/faq (checked 2026-12-07): `ollama ps` PROCESSOR column shows 100% GPU, 100% CPU, or a CPU/GPU split | Show the ollama ps output on screen for every model | no |
+| C16-C9 | With the network unplugged and Wi-Fi off, the local model still answers. | HYPOTHESIS | Pending on-camera test | Proves no network dependency for that run only | no |
+| C16-C10 | Longer context increases memory use and changes speed on this card. | HYPOTHESIS | Pending measurement (short vs long prompt) | Same model and settings | no |
 
 ## G4 Promise lock (proposed)
 - Selected pair: #0 — I Ran a Private ChatGPT on a 4 GB GPU / GPU close-up with a live chat window; words: 4GB GPU. MY AI.
@@ -62,7 +67,7 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: Setup + 3 models + quality comparison; 10-13 min if each model segment adds a new data point.
+- Duration rationale: ~1,270 words of narration (review render 7:52 incl. holds for pending results); narrated measurements expected to bring it to 9-11 min.
 - Primary metric: Average view duration and percentage viewed (does measured data hold attention)
 - Hypothesis: A measured, side-by-side format with a live speed counter holds attention better than the channel's tutorial format.
 - Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.

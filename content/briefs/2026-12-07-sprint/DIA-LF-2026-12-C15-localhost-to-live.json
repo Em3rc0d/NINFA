@@ -127,16 +127,64 @@
     },
     {
       "id": "C15-C6",
-      "wording": "A permanent hostname through a named tunnel needs a Cloudflare account and a domain whose DNS is on Cloudflare.",
+      "wording": "Publishing an application through a Cloudflare Tunnel hostname requires a Cloudflare account and a domain on Cloudflare.",
       "evidence_class": "EXTERNAL_REPORTED",
-      "source_ref": "Secondary: https://flaviocopes.com/cloudflare-tunnel/ (2026-09-22); Cloudflare docs state quick tunnels need no account or domain. Replace with a primary Cloudflare source before G6.",
+      "source_ref": "https://developers.cloudflare.com/tunnel/setup (checked 2026-12-07); quick tunnels need no account or domain",
       "scope": "Recheck on recording day",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C7",
+      "wording": "Pages served from http://localhost count as secure contexts; plain http from another host does not, and many browser APIs are restricted to secure contexts.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://developer.mozilla.org/en-US/docs/Web/Security/Secure_contexts and .../features_restricted_to_secure_contexts (checked 2026-12-07)",
+      "scope": "Show the exact APIs used in the demo app; browser support varies",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C8",
+      "wording": "GitHub signs webhook deliveries with the webhook secret in the X-Hub-Signature-256 header (HMAC-SHA256); receivers should validate it.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries (checked 2026-12-07)",
+      "scope": "Header absent if no secret is configured",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C9",
+      "wording": "Tailscale Serve shares a local service only within the tailnet; Funnel publishes it to the public internet (only on ports 443, 8443 and 10000, over TLS).",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://tailscale.com/docs/features/tailscale-serve and https://tailscale.com/docs/features/tailscale-funnel (checked 2026-12-07)",
+      "scope": "Funnel requires the funnel node attribute in the tailnet policy",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C10",
+      "wording": "A Cloudflare Tunnel's DNS record is independent of the tunnel: if the tunnel stops, the record stays and visitors see an error, so clean-up means removing both.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://developers.cloudflare.com/tunnel/concepts/routing/ (checked 2026-12-07)",
+      "scope": "Locally-managed tunnels",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C11",
+      "wording": "Dev servers such as Vite expose the app on the local network with a host option.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://vite.dev/config/server-options.html#server-host (checked 2026-12-07)",
+      "scope": "--host listens on all addresses (LAN and public). On WSL2, host: true alone is not enough to reach it from the LAN — relevant to the owner's Windows+WSL setup",
+      "reviewed": false
+    },
+    {
+      "id": "C15-C12",
+      "wording": "Each tunnel adds a hop through the provider's network; extra latency is small for demos.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending measured round-trip times on screen",
+      "scope": "Owner's network; cut if not measured",
       "reviewed": false
     }
   ],
   "promise": "You'll know which free way to put a localhost app online fits your case — quick demo, webhook testing, or something that stays up — and the catch of each.",
   "payoff": "Three options demonstrated live on the same app from a phone, with the observed catch for each and a one-screen decision table.",
-  "duration_rationale": "Three live setups plus a decision table; 8-11 min. Each option must change the viewer's decision or be cut.",
+  "duration_rationale": "~1,390 words of narration (review render 8:02 incl. holds); live demos expected to bring it to 9-10 min. Each option must change the viewer's decision or be cut.",
   "primary_metric": "Long-form views from YouTube search and Shorts-to-long-form conversion from the localhost Short",
   "hypothesis": "A long-form follow-up linked from the best-performing Short converts some of its audience and earns search traffic on 'localhost to internet' queries.",
   "knowledge_review": {

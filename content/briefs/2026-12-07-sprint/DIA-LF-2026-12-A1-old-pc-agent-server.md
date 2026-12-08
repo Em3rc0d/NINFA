@@ -56,6 +56,13 @@ Openings:
 | A1-C4 | The first real task failed in a way the agent reported as done. | HYPOTHESIS | Pending run log | Replace with observed outcome or cut | no |
 | A1-C5 | Tailscale's Personal plan is free for non-commercial use, with unlimited user devices. | EXTERNAL_REPORTED | https://tailscale.com/pricing (checked 2026-12-07; recheck on recording day) | Plan terms drift; non-commercial-use condition must be stated | no |
 | A1-C6 | Electricity cost: [X] per month at [tariff]. | HYPOTHESIS | Pending plug-meter measurement | Owner tariff; label estimate if not measured | no |
+| A1-C7 | Membership in the docker group grants root-level privileges on the host. | EXTERNAL_REPORTED | https://docs.docker.com/engine/install/linux-postinstall/ (checked 2026-12-07) | Linux Docker Engine; wording on screen: 'root in disguise' | no |
+| A1-C8 | Docker offers a rootless mode that runs the daemon and containers as a non-root user; Podman can run rootless. | EXTERNAL_REPORTED | https://docs.docker.com/engine/security/rootless/ and Podman rootless (Red Hat / SUSE docs, e.g. https://documentation.suse.com/smart/container/html/rootless-podman/index.html) (checked 2026-12-07) | Feature availability depends on distro/kernel; subuid/subgid setup may be required | no |
+| A1-C9 | Topic names on the public ntfy.sh server are public; an unguessable topic name acts as the password unless access control is set up. | EXTERNAL_REPORTED | https://docs.ntfy.sh/ and https://docs.ntfy.sh/terms/ (checked 2026-12-07) | Public ntfy.sh service; self-hosting changes this | no |
+| A1-C10 | A repository rule can require a pull request before changes reach the main branch. | EXTERNAL_REPORTED | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule and .../managing-rulesets/available-rules-for-rulesets (checked 2026-12-07) | Available for public repos on GitHub Free; private repos need a paid plan — check the owner's repo type on screen | no |
+| A1-C11 | Ubuntu can install security updates automatically via unattended-upgrades. | EXTERNAL_REPORTED | https://documentation.ubuntu.com/server/how-to/software/automatic-updates (checked 2026-12-07) | unattended-upgrades is installed and enabled by default on Ubuntu Server (security updates, daily); the on-screen step confirms rather than installs | no |
+| A1-C12 | Most PC firmware has a setting to power on automatically after a power loss; its name varies by manufacturer. | OWN_OBSERVED | Owner BIOS capture on recording day (to capture) | Owner's board; generic wording for others | no |
+| A1-C13 | Good first agent tasks are easy to check and easy to undo (tests, one dependency, docs); wait on migrations, production, auth/payments/secrets. | ILLUSTRATIVE | Editorial guidance (opinion), consistent with the brief's approval-before-promotion rule | Labelled as advice, not a measured result | no |
 
 ## G4 Promise lock (proposed)
 - Selected pair: #0 — I Turned My Old PC Into an AI Agent Server / Beige tower left, terminal with agent output right; words: OLD PC. AI AGENT. (sequel framing to predecessor thumbnail)
@@ -65,7 +72,7 @@ Openings:
 - HYPOTHESIS claims must be replaced by observed results or cut before G6.
 
 ## G5–G9
-- Duration rationale: ~630 words of drafted narration plus live demo footage; 9-12 min if the demo beats carry real state changes. Cut rather than pad.
+- Duration rationale: ~1,450 words of narration (review render 8:27 incl. holds); owner captures and measured results expected to bring it to 9-11 min. Length comes from how-to substance (setup, security, maintenance), not padding.
 - Primary metric: First-30-second retention (vs channel baseline: ~30 s average view on predecessor)
 - Hypothesis: Opening on the finished result (notification + reveal) raises first-30s retention versus the predecessor's opening, at similar CTR from the sequel framing.
 - Script / storyboard: DRAFT — see script_ref / storyboard_ref in the JSON.

@@ -117,11 +117,51 @@
       "source_ref": "Own explanation",
       "scope": "Conceptual",
       "reviewed": false
+    },
+    {
+      "id": "C16-C6",
+      "wording": "Ollama serves a local HTTP API by default at http://localhost:11434/api.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "https://docs.ollama.com/api/introduction (checked 2026-12-07)",
+      "scope": "Default host; configurable",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C7",
+      "wording": "Rule of thumb: weight memory ≈ parameters × bits per weight ÷ 8 (e.g. 4B at 4-bit ≈ 2 GB), plus extra memory for the context.",
+      "evidence_class": "ILLUSTRATIVE",
+      "source_ref": "Arithmetic approximation; real model sizes shown on screen",
+      "scope": "Real files are larger (mixed quantization, metadata)",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C8",
+      "wording": "The runner can split a model that does not fit between GPU and CPU, at lower speed.",
+      "evidence_class": "EXTERNAL_REPORTED",
+      "source_ref": "Ollama docs/FAQ on GPU/CPU split (not re-checked in this session; verify on recording day)",
+      "scope": "Confirm with ollama ps output on screen",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C9",
+      "wording": "With the network unplugged and Wi-Fi off, the local model still answers.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending on-camera test",
+      "scope": "Proves no network dependency for that run only",
+      "reviewed": false
+    },
+    {
+      "id": "C16-C10",
+      "wording": "Longer context increases memory use and changes speed on this card.",
+      "evidence_class": "HYPOTHESIS",
+      "source_ref": "Pending measurement (short vs long prompt)",
+      "scope": "Same model and settings",
+      "reviewed": false
     }
   ],
   "promise": "You'll see exactly how fast and how good a private local AI is on a 4 GB GPU, and which jobs it's actually enough for.",
   "payoff": "Measured tokens/s per model, side-by-side answers on the same prompts, and a clear 'use local for / don't use local for' verdict.",
-  "duration_rationale": "Setup + 3 models + quality comparison; 10-13 min if each model segment adds a new data point.",
+  "duration_rationale": "~1,270 words of narration (review render 7:52 incl. holds for pending results); narrated measurements expected to bring it to 9-11 min.",
   "primary_metric": "Average view duration and percentage viewed (does measured data hold attention)",
   "hypothesis": "A measured, side-by-side format with a live speed counter holds attention better than the channel's tutorial format.",
   "knowledge_review": {

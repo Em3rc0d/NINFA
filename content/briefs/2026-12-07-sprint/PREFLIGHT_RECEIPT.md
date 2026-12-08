@@ -1,6 +1,6 @@
-# Preflight receipt — sprint 2026-12-07
+# Preflight receipt — sprint 2026-12-07 (long-form revision)
 
-Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 2026-12-07T16:12:46-05:00
+Base: main @ e1137dc6dd0b259ab0c2faaa54f490466e0ff32a · Node v22.23.5 · run 2026-12-07T22:22:39-05:00
 
 ## Validator self-test
 ```
@@ -61,4 +61,4 @@ Base: main @ ea3c7d538b8b73ff076fdfb527732a9fbd8de6c6 · Node v22.23.5 · run 20
 ```
 
 ## Reading
-All three briefs now carry script and storyboard refs. Agent-completable structural fields pass. Remaining blockers are human gates by design: rights and editorial review refs, novelty confirmation, claim review, promise/rights/editorial status, knowledge disclosure review. Even STRUCTURALLY_READY would not be semantic approval or publish authority.
+All three briefs carry long-form script and storyboard refs and extended claim ledgers. Remaining blockers are human gates by design: rights and editorial review refs, novelty confirmation, claim review, promise/rights/editorial status, knowledge disclosure review. Structural readiness would still not be semantic approval or publish authority.

@@ -191,7 +191,7 @@
   ],
   "promise": "By the end you can turn an old PC into a box that runs an AI coding agent unattended, survives disconnects and reboots, keeps the agent's actions contained, and tells you when it's done.",
   "payoff": "Working 4-layer setup shown end to end on the owner's machine, the first real failure and its fix, cost table with measured or labeled values, verdict: Does it automate? [YES/PARTLY/NOT YET].",
-  "duration_rationale": "~1,450 words of narration (review render 8:27 incl. holds); owner captures and measured results expected to bring it to 9-11 min. Length comes from how-to substance (setup, security, maintenance), not padding.",
+  "duration_rationale": "~1,430 words of narration after the cut pass (review render 8:25 incl. holds); owner captures and measured results expected to bring it to 9-11 min.",
   "primary_metric": "First-30-second retention (vs channel baseline: ~30 s average view on predecessor)",
   "hypothesis": "Opening on the finished result (notification + reveal) raises first-30s retention versus the predecessor's opening, at similar CTR from the sequel framing.",
   "knowledge_review": {
